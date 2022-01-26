@@ -1,1 +1,3 @@
-Welcome to the bk-scheduling wiki!
+# Welcome to the bk-scheduling wiki!
+
+Table of Contents:
