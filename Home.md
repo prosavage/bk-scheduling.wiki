@@ -4,4 +4,4 @@ For our COMP 4710 Senior Design Project, we were tasked with making a web applic
 
 ***
 
-Table of Contents:
+## Table of Contents:
